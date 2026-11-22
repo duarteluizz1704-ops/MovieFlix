@@ -6,6 +6,7 @@
  * Configura a sessão e a conexão com o banco de dados MovieFlix.
  * Utiliza PDO para permitir que as páginas do sistema acessem o MySQL.
  * A conexão é armazenada na variável $pdo para ser utilizada em outros arquivos.
+ * Falhas de conexão são registradas no log do servidor, sem expor detalhes ao usuário.
  */
 
 
@@ -38,8 +39,12 @@ try {
 
 } catch (PDOException $erro) {
 
-    // Se não conectar, interrompe e mostra o motivo
+    // O detalhe técnico vai só para o log do servidor (nunca para a tela)
 
-    die("Erro ao conectar ao banco de dados: " . $erro->getMessage());
+    error_log("Falha na conexão com o banco: " . $erro->getMessage());
+
+    http_response_code(500);
+
+    die("Serviço temporariamente indisponível. Tente novamente mais tarde.");
 }
 ?>

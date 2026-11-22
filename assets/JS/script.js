@@ -1,27 +1,47 @@
 // COMPORTAMENTOS GERAIS DO SITE
 
 
-// BOTÃO DE MOSTRAR E OCULTAR SENHA
+// MOSTRAR E OCULTAR SENHAS
 
-const campoSenha = document.querySelector("#senha");
-const mostrarSenha = document.querySelector("#mostrarSenha");
+const botoesSenhaCadastro = document.querySelectorAll(
+    ".botao-mostrar-senha"
+);
 
-// Só executa se os elementos existirem na página
+botoesSenhaCadastro.forEach((botao) => {
 
-if (campoSenha && mostrarSenha) {
+    botao.addEventListener("click", function () {
 
-    mostrarSenha.addEventListener("click", () => {
+        const idCampo = this.dataset.alvo;
 
-        const estaOculta = campoSenha.type === "password";
+        const campo = document.getElementById(idCampo);
 
-        campoSenha.type = estaOculta ? "text" : "password";
+        const imagem = this.querySelector("img");
+
+        if (!campo || !imagem) {
+            return;
+        }
+
+        if (campo.type === "password") {
+
+            campo.type = "text";
+
+            imagem.src = "assets/IMG/naoverSenha.png";
+
+            this.setAttribute("aria-label", "Ocultar senha");
+
+        } else {
+
+            campo.type = "password";
+
+            imagem.src = "assets/IMG/verSenha.png";
+
+            this.setAttribute("aria-label", "Mostrar senha");
+
+        }
 
     });
 
-}
-
-
-
+});
 
 // VALIDAÇÃO SIMPLES DO CADASTRO
 

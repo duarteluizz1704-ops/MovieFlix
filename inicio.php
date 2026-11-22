@@ -84,9 +84,6 @@
                     <p>Confira alguns dos filmes mais procurados.</p>
                 </div>
 
-                <a href="produto.php" class="ver-mais">
-                    Ver catálogo completo →
-                </a>
             </div>
 
 
@@ -209,9 +206,6 @@
                     <p>Veja o que nossa comunidade está dizendo.</p>
                 </div>
 
-                <a href="produto.php" class="ver-mais">
-                    Ver mais →
-                </a>
             </div>
 
 
@@ -277,8 +271,6 @@
 
                 <p>Adrenalina, Tiro, Porrada e Bomba.</p>
 
-                <strong>Ver filmes →</strong>
-
             </a>
 
 
@@ -292,8 +284,6 @@
                 <h3>Ficção científica</h3>
 
                 <p>Explore mundos e possibilidades.</p>
-
-                <strong>Ver filmes →</strong>
 
             </a>
 
@@ -309,8 +299,6 @@
 
                 <p>Histórias para dar boas risadas.</p>
 
-                <strong>Ver filmes →</strong>
-
             </a>
 
 
@@ -324,8 +312,6 @@
                 <h3>Terror</h3>
 
                 <p>Terror e medo para quem aguenta.</p>
-
-                <strong>Ver filmes →</strong>
 
             </a>
 

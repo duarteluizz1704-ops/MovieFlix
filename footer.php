@@ -44,9 +44,9 @@
 
             <h3>Atualização</h3>
 
-            <p>Atualizado em: <span>15/11/2026</span></p>
+            <p>Atualizado em: <span>20/11/2026</span></p>
 
-            <p>Versão: <span>3.0</span></p>
+            <p>Versão: <span>3.1</span></p>
 
         </div>
 

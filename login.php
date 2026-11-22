@@ -30,6 +30,9 @@ if (isset($_SESSION["id_usuario"])) {
 
 $erro = "";
 
+$sucesso = $_SESSION["sucesso_cadastro"] ?? "";
+unset($_SESSION["sucesso_cadastro"]);
+
 // Verifica se o formulário foi enviado
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
@@ -152,6 +155,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             
             <form id="formLogin" method="POST" action="login.php">
 
+                <?php if ($sucesso !== ""): ?>
+                    <p class="mensagem-sucesso"><?= htmlspecialchars($sucesso) ?></p>
+                <?php endif; ?>
+
                 <?php if ($erro !== ""): ?>
                     <p class="mensagem-erro">
                         <?= htmlspecialchars($erro) ?>
@@ -176,21 +183,20 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                         type="password"
                         id="senha"
                         name="senha"
-                        required 
-                        placeholder="********"
+                        required
+                        placeholder="Digite sua senha"
                     >
 
-                    <button type="button" id="mostrarSenha">
-                        <svg viewBox="0 0 24 24" width="22" height="22"
-                            fill="none" stroke="#112849"
-                            stroke-width="2" stroke-linecap="round"
-                            stroke-linejoin="round">
-
-                            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/>
-
-                            <circle cx="12" cy="12" r="3"/>
-
-                        </svg>
+                    <button
+                        type="button"
+                        class="botao-mostrar-senha"
+                        data-alvo="senha"
+                        aria-label="Mostrar senha"
+                    >
+                        <img
+                            src="assets/IMG/verSenha.png"
+                            alt=""
+                        >
                     </button>
 
                 </div>

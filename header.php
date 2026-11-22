@@ -63,9 +63,15 @@ $paginaAtual = basename($_SERVER["PHP_SELF"]);
 
         </div>
 
-        <a href="sobre.php">Sobre</a>
+        <a href="sobre.php" 
+        class="<?= $paginaAtual === 'sobre.php' ? 'link-ativo' : '' ?>">
+            Sobre
+        </a>
 
-        <a href="contato.php">Contato</a>
+        <a href="contato.php" 
+        class="<?= $paginaAtual === 'contato.php' ? 'link-ativo' : '' ?>">
+            Contato
+        </a>
 
 
         <?php if (!$logado): ?>
@@ -133,16 +139,15 @@ $paginaAtual = basename($_SERVER["PHP_SELF"]);
 
                         <!-- OPÇÕES DO ADMINISTRADOR -->
 
-                        <a href="dashboard.php"
-                           class="<?= $paginaAtual === 'dashboard.php' ? 'selecionado' : '' ?>">
-                            Dashboard
-                        </a>
+                        <a href="dashboard.php">Dashboard</a>
 
-                        <a href="filmes.php">Gerenciar filmes</a>
+                        <a href="filmes.php">Filmes</a>
 
                         <a href="alugueis.php">Aluguéis</a>
 
                         <a href="avaliacoes.php">Avaliações</a>
+
+                        <a href="usuarios.php">Usuários</a>
 
                     <?php else: ?>
 
@@ -152,12 +157,9 @@ $paginaAtual = basename($_SERVER["PHP_SELF"]);
 
                         <a href="minhas_avaliacoes.php">Minhas avaliações</a>
 
-                    <?php endif; ?>
+                        <a href="perfil.php">Meu Perfil</a>
 
-                    <a href="perfil.php"
-                       class="<?= $paginaAtual === 'perfil.php' ? 'selecionado' : '' ?>">
-                        Meu perfil
-                    </a>
+                    <?php endif; ?>
 
                     <hr>
 

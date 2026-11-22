@@ -1,3 +1,25 @@
+<?php 
+require_once "includes/config.php";
+
+// Verifica se o usuário é administrador
+if (
+    !isset($_SESSION["id_usuario"]) ||
+    $_SESSION["tipo_usuario"] !== "admin"
+) {
+    header("Location: login.php");
+    exit;
+}
+
+// Token de segurança
+if (empty($_SESSION["csrf_token"])) {
+    $_SESSION["csrf_token"] = bin2hex(random_bytes(32));
+}
+
+$csrfToken = $_SESSION["csrf_token"];
+
+$erro = "";
+?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -30,7 +52,7 @@
                     GERENCIAMENTO DO SISTEMA
                 </span>
 
-                <h1>Dashboard</h1>
+                <h1 class="titulo-dashboard">Dashboard</h1>
 
                 <p>
                     Acompanhe os dados e o desempenho da MovieFlix.
@@ -38,7 +60,7 @@
             </div>
 
             <div class="data-dashboard">
-                <span>Painel administrativo</span>
+                <span>Área administrativa</span>
                 <strong>Visão geral</strong>
             </div>
 

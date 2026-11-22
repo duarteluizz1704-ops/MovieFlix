@@ -1,46 +1,73 @@
 # MovieFlix
 
-Sistema Web de locadora de filmes. O cliente faz o aluguel da produção desejada, recebe a permissão de assistir determinada obra até certo período de tempo. Além da possibilidade da avalição de diversos filmes.
+Sistema web de locadora de filmes desenvolvido como projeto do curso técnico em Desenvolvimento de Sistemas. O MovieFlix permite que usuários acessem o catálogo de filmes, consultem informações sobre as obras e utilizem as funcionalidades disponíveis no sistema.
 
 ## Funcionalidades
 
-- Cadastro e login de diversos usuários
-- Catálogo diversos e variados de filmes
-- Aluguel de filmes prático
-- Sistema de avaliações das obras
-- Envio de críticas, elogios ou dúvidas
-- Painel de perfil para registro de suas atividades no sistema
-- Painel administrativo
+- Cadastro e login de usuários.
+- Validação de dados durante o cadastro.
+- Criptografia de senhas utilizando `password_hash()`.
+- Autenticação e controle de sessões.
+- Separação de acesso entre clientes e administradores.
+- Catálogo de filmes.
+- Página de informações dos filmes.
+- Painel administrativo.
+- Gerenciamento de usuários cadastrados.
+- Pesquisa de usuários por nome ou e-mail.
+- Consulta de informações relacionadas utilizando JOINs.
+- Ativação e desativação lógica de contas.
+- Reativação de usuários desativados.
+- Registro de operações administrativas (auditoria).
+- Gerenciamento de filmes.
+- Cadastro de novos filmes.
+- Edição de informações dos filmes cadastrados.
+- Desativação lógica de filmes.
+- Reativação de filmes desativados.
+- Perfil do usuário.
+- Edição de informações pessoais.
+- Cadastro, atualização e remoção de endereço pelo perfil.
+- Exibição resumida de endereço no gerenciamento de usuários.
+- Formulário de contato.
+- Sistema de aluguel, avaliações e cupons em desenvolvimento.
 
-## Tecnologias
+## Tecnologias utilizadas
 
 - PHP 8.2
-- MySQL 8
-- HTML, CSS e JavaScript
-- XAMPP (ambiente local)
+- MySQL / MariaDB
+- HTML5
+- CSS3
+- JavaScript
+- PDO (PHP Data Objects)
+- XAMPP (ambiente de desenvolvimento local)
 
-## Como rodar
+## Como executar o projeto
 
-1. Instale o XAMPP e ligue Apache e MySQL.
-2. Copie a pasta `MovieFlix` para `C:\xampp\htdocs`.
-3. No phpMyAdmin, importe `database/movieflix.sql`.
-4. Acesse http://localhost/movieflix
-Passos detalhados em `docs/instalacao.md`.
+1. Instale o XAMPP.
+2. Inicie os serviços Apache e MySQL.
+3. Copie a pasta `MovieFlix` para `C:\xampp\htdocs\`.
+4. Acesse o phpMyAdmin: [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/).
+5. Crie o banco de dados `movieflix`, caso necessário.
+6. Selecione o banco de dados e importe `database/movieflix.sql`.
+7. Verifique a configuração da conexão em `includes/config.php`.
+8. Acesse o sistema pelo navegador:
 
-## Usuário de teste
-
-- E-mail: cinefilo@teste.com
-- Senha: 12345678
+   [http://localhost/MovieFlix/login.php](http://localhost/MovieFlix/login.php)
 
 ## Documentação
 
-- Requisitos: [docs/requisitos.md] (docs/requisitos.md)
-- Banco de dados: [docs/banco-de-dados.md] (docs/banco-de-dados.md)
-- Manual do usuário: [docs/manual-usuario.md] (docs/manual-usuario.md)
-  
+- [Requisitos do sistema](docs/requisitos.md)
+- [Banco de dados](docs/banco-de-dados.md)
+- [Manual do usuário](docs/manual-usuario.md)
+- [Instalação](docs/instalacao.md)
+- [Sprint 01](docs/sprint-01.md)
+- [Telas e fluxos](docs/telas-e-fluxos.md)
+
 ## Equipe
 
-- Luiz Arthur : back-end / front-end / banco de dados / documentação
+**Luiz Arthur** — Desenvolvimento front-end, back-end, banco de dados e documentação.
 
-Projeto do curso técnico em Desenvolvimento de Sistemas —
-ETE Porto Digital, 2026.
+## Projeto acadêmico
+
+Curso Técnico em Desenvolvimento de Sistemas  
+ETE Porto Digital  
+2026
