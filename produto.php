@@ -67,8 +67,9 @@
                             <option>Terror</option>
                             <option>Drama</option>
                             <option>Romance</option>
-                            <option>Animação</option>
+                            <option>Herói</option>
                             <option>Nacional</option>
+                            <option>História</option>
                         </select>
                     </div>
 
@@ -203,7 +204,6 @@
                         <h3>Cara de Barro</h3>
                         <p class="genero-catalogo">Terror / Suspense</p>
                         <p class="ano-catalogo">Lançamento: 2026</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -219,9 +219,8 @@
 
                     <div class="dados-filme">
                         <h3>Minha Melhor Amiga</h3>
-                        <p class="genero-catalogo">Drama</p>
+                        <p class="genero-catalogo">Drama / Nacional</p>
                         <p class="ano-catalogo">Lançamento: 2026</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -231,15 +230,14 @@
                 <article class="card-catalogo">
 
                     <div class="poster-catalogo">
-                        <img src="assets/IMG/aindaestouAqui2024.jpg"
-                             alt="Pôster de Ainda Estou Aqui">
+                        <img src="assets/IMG/homemAranha2026.jpg"
+                             alt="Pôster de Homem Aranha Um Novo Dia">
                     </div>
 
                     <div class="dados-filme">
                         <h3>Ainda Estou Aqui</h3>
-                        <p class="genero-catalogo">Drama / Nacional</p>
-                        <p class="ano-catalogo">Lançamento: 2024</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
+                        <p class="genero-catalogo">Aventura / Ficção científica</p>
+                        <p class="ano-catalogo">Lançamento: 2026</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -257,7 +255,6 @@
                         <h3>Godzilla Minus One</h3>
                         <p class="genero-catalogo">Ação / Ficção científica</p>
                         <p class="ano-catalogo">Lançamento: 2026</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -301,7 +298,6 @@
                         <h3>Avatar</h3>
                         <p class="genero-catalogo">Ficção científica / Aventura</p>
                         <p class="ano-catalogo">Lançamento: 2009</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -319,7 +315,6 @@
                         <h3>Vingadores: Guerra Infinita</h3>
                         <p class="genero-catalogo">Ação / Heróis</p>
                         <p class="ano-catalogo">Lançamento: 2018</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
@@ -336,7 +331,6 @@
                         <h3>Titanic</h3>
                         <p class="genero-catalogo">Romance / Drama</p>
                         <p class="ano-catalogo">Lançamento: 1997</p>
-                        <p class="preco-catalogo">Consulte o catálogo</p>
                         <div class="nota-catalogo">☆☆☆☆☆ <span>--/5</span></div>
                     </div>
 
